@@ -1,85 +1,69 @@
 <div align="center">
-  <img
-    width="100%"
-    alt="JustinTuanKhanh · E-commerce Software"
-    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,52:4338CA,100:0F766E&amp;height=190&amp;section=header&amp;text=JustinTuanKhanh&amp;fontSize=45&amp;fontColor=FFFFFF&amp;fontAlignY=39&amp;desc=E-commerce%20Software&amp;descAlignY=65&amp;descSize=17"
-  />
+  <img src="./assets/galaxy/justin-galaxy.gif" alt="JustinTuanKhanh · E-commerce Software · Trường sao Andromeda" width="100%" />
 
   <h1>Nguyễn Tuấn Khanh</h1>
-
-  <p><strong>Mình phát triển phần mềm hỗ trợ hoạt động trên các sàn thương mại điện tử.</strong></p>
+  <p>Mình phát triển phần mềm hỗ trợ hoạt động trên các sàn thương mại điện tử.</p>
 
   <a href="https://muasamtingting.shop">
     <img alt="Mở muasamtingting.shop" src="https://img.shields.io/badge/muasamtingting.shop-0F766E?style=for-the-badge" />
   </a>
   <a href="https://github.com/JustinTuanKhanh?tab=repositories">
-    <img alt="Xem mã nguồn công khai" src="https://img.shields.io/badge/M%C3%A3%20ngu%E1%BB%93n-312E81?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
+    <img alt="Xem repository trên GitHub" src="https://img.shields.io/badge/Repositories-312E81?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
   </a>
 
   <p>
-    <a href="#gioi-thieu">Giới thiệu</a> ·
     <a href="#du-an">Dự án</a> ·
-    <a href="#cong-nghe">Công nghệ</a> ·
-    <a href="#github">GitHub</a>
+    <a href="#github-metrics">GitHub Metrics</a> ·
+    <a href="#thu-vien-thien-ha">Thư viện thiên hà</a>
   </p>
 </div>
 
----
-
-<a name="gioi-thieu"></a>
-
-## 👋 Giới thiệu
-
-Chào bạn, mình là **Nguyễn Tuấn Khanh**, trên GitHub là **@JustinTuanKhanh**.
-Hiện mình tập trung phát triển **Mua Sắm Ting Ting** và xây dựng thêm các dự án phần mềm khác.
-
 <a name="du-an"></a>
 
-## 🚀 Dự án
+## Dự án đang phát triển
 
-### Mua Sắm Ting Ting
+[![Mua Sắm Ting Ting · muasamtingting.shop](./assets/galaxy/mua-sam-ting-ting.webp)](https://muasamtingting.shop)
 
-> **Phần mềm hỗ trợ sàn thương mại điện tử**
->
-> Đây là dự án mình đang tập trung phát triển.
->
-> **Trạng thái** · Đang phát triển  
-> **Website** · [muasamtingting.shop](https://muasamtingting.shop)
+**Mua Sắm Ting Ting** là dự án phần mềm hỗ trợ sàn thương mại điện tử mà mình đang tập trung phát triển.
 
-### Các dự án khác
+Mình cũng đang xây dựng thêm các dự án phần mềm khác. [Xem các repository công khai](https://github.com/JustinTuanKhanh?tab=repositories&type=source).
 
-Mình đang phát triển thêm một số dự án. Bạn có thể xem các repository đã công khai trên [GitHub của mình](https://github.com/JustinTuanKhanh?tab=repositories&type=source).
+<a name="github-metrics"></a>
 
-<!--
-Khi sẵn sàng giới thiệu thêm một dự án, sao chép khối sau:
+## GitHub Metrics
 
-### [Tên dự án](https://link-du-an)
+[![Thống kê GitHub của JustinTuanKhanh. 9 repo công khai, 4 repo gốc, 3 sao, 1 người theo dõi. Kèm lịch đóng góp 12 tháng và các ngôn ngữ chính là PHP và HTML.](./assets/galaxy/github-metrics.png)](https://github.com/JustinTuanKhanh?tab=overview)
 
-Một câu mô tả dự án giúp ai làm được việc gì.
+Số liệu chụp ngày **03/12/2026** từ hồ sơ GitHub công khai. [Xem hoạt động mới nhất trên GitHub](https://github.com/JustinTuanKhanh?tab=overview).
 
-**Trạng thái** · Đang phát triển
-**Công nghệ** · Tên công nghệ
--->
+<details>
+  <summary>Cách tính số liệu</summary>
 
-<a name="cong-nghe"></a>
+- **Repository gốc** là repository công khai do tài khoản sở hữu, không tính fork.
+- **Sao** là tổng sao trên các repository công khai của tài khoản, gồm cả fork.
+- **Ngôn ngữ chính** được đếm theo số repository gốc công khai dùng ngôn ngữ đó làm ngôn ngữ chính.
+- **Lịch đóng góp** lấy theo mức hoạt động từng ngày hiển thị trên hồ sơ công khai.
 
-## 🛠️ Công nghệ trong các repository công khai
+</details>
 
-<p>
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=111827" />
-  <img alt="PHP" src="https://img.shields.io/badge/PHP-533EA8?style=flat-square&amp;logo=php&amp;logoColor=white" />
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-B93815?style=flat-square&amp;logo=html5&amp;logoColor=white" />
-</p>
+<a name="thu-vien-thien-ha"></a>
 
-<a name="github"></a>
+## Thư viện thiên hà
 
-## 📈 Hoạt động trên GitHub
+<div align="center">
+  <img src="./assets/galaxy/milky-way.gif" alt="Dải Ngân Hà nhìn từ Trái Đất, với hiệu ứng sao lấp lánh" width="100%" />
+  <a href="https://esahubble.org/images/heic0506a/"><img src="./assets/galaxy/whirlpool.gif" alt="Thiên hà xoắn ốc Whirlpool M51 với hiệu ứng sao băng" width="49%" /></a>
+  <a href="https://esawebb.org/images/weic2216a/"><img src="./assets/galaxy/pillars.gif" alt="Các Cột Sáng Tạo trong Tinh vân Đại Bàng với hiệu ứng sao lấp lánh" width="49%" /></a>
+</div>
 
-- [Xem đóng góp và hoạt động công khai](https://github.com/JustinTuanKhanh?tab=overview)
-- [Xem các repository gốc](https://github.com/JustinTuanKhanh?tab=repositories&type=source)
+<details>
+  <summary>Nguồn ảnh và thiết kế</summary>
 
-<img
-  width="100%"
-  alt=""
-  src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0F172A,52:4338CA,100:0F766E&amp;height=75&amp;section=footer"
-/>
+- Banner Andromeda · NASA, ESA, J. Dalcanton, B. F. Williams, L. C. Johnson, nhóm PHAT và R. Gendler. [Ảnh Hubble](https://esahubble.org/images/heic1502a/)
+- Ảnh dự án Cosmic Cliffs · NASA, ESA, CSA và STScI. [Ảnh Webb](https://esawebb.org/images/weic2205a/)
+- Dải Ngân Hà · ESO/S. Brunier. [Ảnh ESO](https://www.eso.org/public/images/eso0932a/)
+- Whirlpool M51 · NASA, ESA, S. Beckwith (STScI) và Hubble Heritage Team (STScI/AURA). [Ảnh Hubble](https://esahubble.org/images/heic0506a/)
+- Các Cột Sáng Tạo · NASA, ESA, CSA, STScI, J. DePasquale, A. Koekemoer và A. Pagan (STScI). [Ảnh Webb](https://esawebb.org/images/weic2216a/)
+- Thiết kế bảng thống kê lấy cảm hứng từ [lowlighter/metrics](https://github.com/lowlighter/metrics).
+
+</details>
